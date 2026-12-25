@@ -1,6 +1,12 @@
 function love.conf(t)
-  t.identity = "my-game"       -- save folder name
-  t.window.title = "My Game"
-  t.window.width = 800
-  t.window.height = 600
+  t.identity = "petals after rain"       -- save folder name
+  t.window.title = "Petals After Rain"
+  t.window.width = 960
+  t.window.height = 640
+  t.window.resizable = true
+  t.window.minwidth = 720
+  t.window.minheight = 480
+  t.console = false
+  t.modules.joystick = true
+  t.modules.physics = false
 end
